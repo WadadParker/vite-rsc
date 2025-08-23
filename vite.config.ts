@@ -9,25 +9,19 @@ export default defineConfig({
   environments: {
     rsc: {
       build: {
-        rollupOptions: {
-          input: { index: "./src/entry.rsc.tsx"}
-        }
+        rollupOptions: { input: { index: "./src/entry.rsc.tsx" } }
       }
     },
 
     ssr: {
       build: {
-        rollupOptions: {
-          input: { index: "./src/entry.ssr.tsx" }
-        }
+        rollupOptions: { input: { index: "./src/entry.ssr.tsx" } }
       }
     },
 
     client: {
       build: {
-        rollupOptions: {
-          input: { index: "./src/entry.browser.tsx"}
-        }
+        rollupOptions: { input: { index: "./src/entry.browser.tsx" } }
       }
     }
   }
