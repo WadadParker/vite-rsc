@@ -14,6 +14,8 @@ export default async function handler(request: Request): Promise<Response> {
   }
   
   // 3. Otherwise (initial page load), delegate to the SSR entry to get HTML
+
+  // @ts-ignore — ignore the untyped import.meta.viteRsc
   const ssrModule = await import.meta.viteRsc.loadModule<typeof import('./entry.ssr.tsx')>('ssr', 'index');
   const htmlStream = await ssrModule.handleSsr(rscStream);
   
